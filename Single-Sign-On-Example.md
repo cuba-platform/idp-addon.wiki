@@ -1,5 +1,3 @@
-# Single-Sign-On Example
-
 In this section, we consider an example of setting up SSO for two applications: Fish and Chips. Fish will be an Identity Provider and Service Provider at the same time, Chips will be a Service Provider.
 
 1. Both applications will be running on localhost, so start with creating aliases in your `hosts` file:
