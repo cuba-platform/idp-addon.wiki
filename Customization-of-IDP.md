@@ -1,5 +1,3 @@
-# Customization of IDP
-
 ## IDP Implementation
 
 IDP entry points are implemented in the `cuba_IdpController` and `cuba_IdpServiceController` Spring MVC controllers. You can create your own controllers and define them in the `idp-dispatcher-spring.xml` file of your **web** module with the same names to provide a customized behaviour.
