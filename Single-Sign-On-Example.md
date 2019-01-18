@@ -14,7 +14,7 @@ In this section, we consider an example of setting up SSO for two applications: 
 | Project       | HTTP port     | AJP port     | Shutdown port |
 |:------------- |:------------- |:-------------|:--------------|
 | Fish          | 8081          | 8011         | 8051          |
-| Chips         | 8082          | 8012         | 8051          |
+| Chips         | 8082          | 8012         | 8052          |
 
 3. Add **idp-addon** as an application component into both projects with the following coordinates:
 
