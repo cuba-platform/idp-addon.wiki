@@ -1,7 +1,3 @@
-# IDP Application Properties
-
-This page contains a description of all available application properties to configure **idp-addon**.
-
 ### Table of contents
 
 * [IdpConfig](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#idpconfig)
