@@ -22,27 +22,27 @@ In SSO environment, when a user enters a Service Provider URL, the SP redirects 
 
 2. Configure addon with application properties:
 
-- `cuba.idp.serviceProviderUrls` - a comma-separated list of service provider URLs (trailing / are required). For example:
+- [cuba.idp.serviceProviderUrls](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpserviceproviderurls) - a comma-separated list of service provider URLs (trailing / are required). For example:
 
 > `cuba.idp.serviceProviderUrls = http://fish:8081/app/,http://chips:8082/app/`
 
-- `cuba.idp.serviceProviderUrlMasks` - a comma-separated list of Java Regex masks for permitted service URLs (trailing / are required). For example:
+- [cuba.idp.serviceProviderUrlMasks](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpserviceproviderurlmasks) - a comma-separated list of Java Regex masks for permitted service URLs (trailing / are required). For example:
 
 > `cuba.idp.serviceProviderUrlMasks = http://your-fish.com/.*,http://your-chips.com/.*`
 
-- `cuba.idp.serviceProviderLogoutUrls` - a comma-separated list of URLs that are used to notify service providers about user logout or session expiration. Standard CUBA applications accept logout requests on the `/dispatch/idpc/logout` path. For example:
+- [cuba.idp.serviceProviderLogoutUrls](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpserviceproviderlogouturls) - a comma-separated list of URLs that are used to notify service providers about user logout or session expiration. Standard CUBA applications accept logout requests on the `/dispatch/idpc/logout` path. For example:
 
 > `cuba.idp.serviceProviderLogoutUrls = http://fish:8081/app/dispatch/idpc/logout,http://chips:8082/app/dispatch/idpc/logout`
 
-- `cuba.idp.trustedServicePassword` - a password which is used in server-to-server communication between SP and IDP.
+- [cuba.idp.trustedServicePassword](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidptrustedservicepassword) - a password which is used in server-to-server communication between SP and IDP.
 
 There is also a number of optional properties:
 
-- `cuba.idp.sessionExpirationTimeoutSec`
-- `cuba.idp.ticketExpirationTimeoutSec`
-- `cuba.idp.sessionExpirationCheckIntervalMs`
-- `cuba.idp.cookieMaxAgeSec`
-- `cuba.idp.cookieHttpOnly`
+- [cuba.idp.sessionExpirationTimeoutSec](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpsessionexpirationtimeoutsec)
+- [cuba.idp.ticketExpirationTimeoutSec](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpticketexpirationtimeoutsec)
+- [cuba.idp.sessionExpirationCheckIntervalMs](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpsessionexpirationcheckintervalms)
+- [cuba.idp.cookieMaxAgeSec](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpcookiemaxagesec)
+- [cuba.idp.cookieHttpOnly](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpcookiehttponly)
 
 ### Service Provider SSO setup
 
@@ -52,14 +52,14 @@ There is also a number of optional properties:
 
 2. Configure addon with application properties:
 
-- `cuba.webAppUrl` - an URL of the application (with the required trailing /). This URL should also be among the URLs defined in the `cuba.idp.serviceProviderUrls` property of IDP. For example:
+- [cuba.webAppUrl](https://doc.cuba-platform.com/manual-7.0/app_properties_reference.html#cuba.webAppUrl) - an URL of the application (with the required trailing /). This URL should also be among the URLs defined in the `cuba.idp.serviceProviderUrls` property of IDP. For example:
 
 > `cuba.webAppUrl = http://fish:8081/app/`
 
-- `cuba.web.idp.enabled` should be set to true to indicate that the application uses IDP authentication.
+- [cuba.web.idp.enabled](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubawebidpenabled) should be set to true to indicate that the application uses IDP authentication.
 
-- `cuba.web.idp.baseUrl` - on this URL the IDP accepts authentication requests. Standard CUBA IDP uses the idp/ path (the trailing / is required). For example:
+- [cuba.web.idp.baseUrl](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubawebidpbaseurl) - on this URL the IDP accepts authentication requests. Standard CUBA IDP uses the idp/ path (the trailing / is required). For example:
 
 > `cuba.web.idp.baseUrl = http://main:8080/app/idp/`
 
-- `cuba.web.idp.trustedServicePassword` - the same as defined for IDP in its `cuba.idp.trustedServicePassword` property.
+- [cuba.web.idp.trustedServicePassword](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubawebidptrustedservicepassword) - the same as defined for IDP in its `cuba.idp.trustedServicePassword` property.
