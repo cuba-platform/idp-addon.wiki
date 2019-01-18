@@ -2,6 +2,24 @@
 
 This page contains a description of all available application properties to configure **idp-addon**.
 
+### Table of contents
+
+* [IdpConfig](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#idpconfig)
+  * [cuba.idp.cookieHttpOnly](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpcookiehttponly)
+  * [cuba.idp.cookieMaxAgeSec](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpcookiemaxagesec)
+  * [cuba.idp.serviceProviderLogoutUrls](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpserviceproviderlogouturls)
+  * [cuba.idp.serviceProviderUrls](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpserviceproviderurls)
+  * [cuba.idp.serviceProviderUrlMasks](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpserviceproviderurlmasks)
+  * [cuba.idp.sessionExpirationTimeoutSec](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpsessionexpirationtimeoutsec)
+  * [cuba.idp.sessionExpirationCheckIntervalMs](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpsessionexpirationcheckintervalms)
+  * [cuba.idp.standardAuthenticationUsers](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpstandardauthenticationusers)
+  * [cuba.idp.ticketExpirationTimeoutSec](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpticketexpirationtimeoutsec)
+  * [cuba.idp.trustedServicePassword](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidptrustedservicepassword)
+* [WebIdpConfig](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#webidpconfig)
+  * [cuba.web.idp.enabled](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubawebidpenabled)
+  * [cuba.web.idp.baseUrl](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubawebidpbaseurl)
+  * [cuba.web.idp.trustedServicePassword](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubawebidptrustedservicepassword)
+
 ## IdpConfig
 
 ### cuba.idp.cookieHttpOnly
