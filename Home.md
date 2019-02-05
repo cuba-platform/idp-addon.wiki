@@ -48,18 +48,18 @@ There is also a number of optional properties:
 
 1. Add **idp-addon** as an application component into a project with the following coordinates:
 
-> `com.haulmont.addon.idp:idp-global:0.1.0`
+    `com.haulmont.addon.idp:idp-global:0.1.0`
 
 2. Configure addon with application properties:
 
-- [cuba.webAppUrl](https://doc.cuba-platform.com/manual-7.0/app_properties_reference.html#cuba.webAppUrl) - an URL of the application (with the required trailing /). This URL should also be among the URLs defined in the `cuba.idp.serviceProviderUrls` property of IDP. For example:
+    - [cuba.webAppUrl](https://doc.cuba-platform.com/manual-7.0/app_properties_reference.html#cuba.webAppUrl) - an URL of the application (with the required trailing /). This URL should also be among the URLs defined in the `cuba.idp.serviceProviderUrls` property of IDP. For example:
 
-> `cuba.webAppUrl = http://fish:8081/app/`
+        `cuba.webAppUrl = http://fish:8081/app/`
 
-- [cuba.web.idp.enabled](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubawebidpenabled) should be set to true to indicate that the application uses IDP authentication.
+    - [cuba.web.idp.enabled](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubawebidpenabled) should be set to true to indicate that the application uses IDP authentication.
 
-- [cuba.web.idp.baseUrl](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubawebidpbaseurl) - on this URL the IDP accepts authentication requests. Standard CUBA IDP uses the idp/ path (the trailing / is required). For example:
+    - [cuba.web.idp.baseUrl](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubawebidpbaseurl) - on this URL the IDP accepts authentication requests. Standard CUBA IDP uses the idp/ path (the trailing / is required). For example:
 
-> `cuba.web.idp.baseUrl = http://main:8080/app/idp/`
+        `cuba.web.idp.baseUrl = http://main:8080/app/idp/`
 
-- [cuba.web.idp.trustedServicePassword](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubawebidptrustedservicepassword) - the same as defined for IDP in its `cuba.idp.trustedServicePassword` property.
+    - [cuba.web.idp.trustedServicePassword](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubawebidptrustedservicepassword) - the same as defined for IDP in its `cuba.idp.trustedServicePassword` property.
