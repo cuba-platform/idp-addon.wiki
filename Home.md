@@ -22,19 +22,19 @@ In SSO environment, when a user enters a Service Provider URL, the SP redirects 
 
 2. Configure addon with application properties:
 
-- [cuba.idp.serviceProviderUrls](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpserviceproviderurls) - a comma-separated list of service provider URLs (trailing / are required). For example:
+    - [cuba.idp.serviceProviderUrls](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpserviceproviderurls) - a comma-separated list of service provider URLs (trailing / are required). For example:
 
-> `cuba.idp.serviceProviderUrls = http://fish:8081/app/,http://chips:8082/app/`
+        `cuba.idp.serviceProviderUrls = http://fish:8081/app/,http://chips:8082/app/`
 
-- [cuba.idp.serviceProviderUrlMasks](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpserviceproviderurlmasks) - a comma-separated list of Java Regex masks for permitted service URLs (trailing / are required). For example:
+    - [cuba.idp.serviceProviderUrlMasks](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpserviceproviderurlmasks) - a comma-separated list of Java Regex masks for permitted service URLs (trailing / are required). For example:
 
-> `cuba.idp.serviceProviderUrlMasks = http://your-fish.com/.*,http://your-chips.com/.*`
+        `cuba.idp.serviceProviderUrlMasks = http://your-fish.com/.*,http://your-chips.com/.*`
 
-- [cuba.idp.serviceProviderLogoutUrls](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpserviceproviderlogouturls) - a comma-separated list of URLs that are used to notify service providers about user logout or session expiration. Standard CUBA applications accept logout requests on the `/dispatch/idpc/logout` path. For example:
+    - [cuba.idp.serviceProviderLogoutUrls](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidpserviceproviderlogouturls) - a comma-separated list of URLs that are used to notify service providers about user logout or session expiration. Standard CUBA applications accept logout requests on the `/dispatch/idpc/logout` path. For example:
 
-> `cuba.idp.serviceProviderLogoutUrls = http://fish:8081/app/dispatch/idpc/logout,http://chips:8082/app/dispatch/idpc/logout`
+        `cuba.idp.serviceProviderLogoutUrls = http://fish:8081/app/dispatch/idpc/logout,http://chips:8082/app/dispatch/idpc/logout`
 
-- [cuba.idp.trustedServicePassword](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidptrustedservicepassword) - a password which is used in server-to-server communication between SP and IDP.
+    - [cuba.idp.trustedServicePassword](https://github.com/cuba-platform/idp-addon/wiki/IDP-Application-Properties#cubaidptrustedservicepassword) - a password which is used in server-to-server communication between SP and IDP.
 
 There is also a number of optional properties:
 
