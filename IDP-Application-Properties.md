@@ -44,7 +44,7 @@ For a SSO Identity Provider, sets a list of URLs that are used to notify service
 
 For example:
 
-> `cuba.idp.serviceProviderLogoutUrls = http://foo:8081/app/dispatch/idpc/logout,http://bar:8082/app/dispatch/idpc/logout`
+`cuba.idp.serviceProviderLogoutUrls = http://foo:8081/app/dispatch/idpc/logout,http://bar:8082/app/dispatch/idpc/logout`
 
 Interface: `IdpConfig`
 
@@ -56,7 +56,7 @@ For a SSO Identity Provider, sets a list of service provider URLs. The values mu
 
 For example:
 
-> `cuba.idp.serviceProviderUrls = http://foo:8081/app/,http://bar:8082/app/`
+`cuba.idp.serviceProviderUrls = http://foo:8081/app/,http://bar:8082/app/`
 
 Interface: `IdpConfig`
 
@@ -70,7 +70,7 @@ Choose the masks carefully to avoid redirecting to untrusted URLs, so trailing '
 
 For example:
 
-> `cuba.idp.serviceProviderUrlMasks = http://your-foo.com/.*,http://your-bar.com/.*`
+`cuba.idp.serviceProviderUrlMasks = http://your-foo.com/.*,http://your-bar.com/.*`
 
 Interface: `IdpConfig`
 
@@ -104,7 +104,7 @@ An empty list means that everyone is allowed to login using external authenticat
 
 For example:
 
-> `cuba.web.standardAuthenticationUsers = admin`
+`cuba.web.standardAuthenticationUsers = admin`
 
 Default value: `<empty list>`
 
@@ -138,7 +138,7 @@ For a SSO Service Provider, enables/disables Identity Provider login mechanism.
 
 For example:
 
-> `cuba.web.idp.enabled = true`
+`cuba.web.idp.enabled = true`
 
 Interface: `WebIdpConfig`
 
@@ -150,7 +150,7 @@ For a SSO Service Provider, sets the URL of an Identity Provider. Standard CUBA 
 
 For example:
 
-> `cuba.web.idp.baseUrl = http://main:8080/app/idp/`
+`cuba.web.idp.baseUrl = http://main:8080/app/idp/`
 
 Interface: `WebIdpConfig`
 
