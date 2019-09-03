@@ -16,7 +16,7 @@ In this section, we consider an example of setting up SSO for two applications: 
 
 3. Add **idp-addon** as an application component into both projects with the following coordinates:
 
-    `com.haulmont.addon.idp:idp-global:0.1.0`
+    `com.haulmont.addon.idp:idp-global:0.2.0`
 
 4. In the Fish project, edit the `web-app.properties` file of the **web** module and add the following properties:
 
