@@ -18,7 +18,7 @@ In SSO environment, when a user enters a Service Provider URL, the SP redirects 
 
 1. Add **idp-addon** as an application component into a project with the following coordinates:
 
-    `com.haulmont.addon.idp:idp-global:0.1.0`
+    `com.haulmont.addon.idp:idp-global:0.2.0`
 
 2. Configure addon with application properties:
 
@@ -48,7 +48,7 @@ There is also a number of optional properties:
 
 1. Add **idp-addon** as an application component into a project with the following coordinates:
 
-    `com.haulmont.addon.idp:idp-global:0.1.0`
+    `com.haulmont.addon.idp:idp-global:0.2.0`
 
 2. Configure addon with application properties:
 
